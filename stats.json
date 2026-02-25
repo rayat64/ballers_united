@@ -1,0 +1,80 @@
+[
+  {
+    "Rank": 1,
+    "Name": "Faiyad",
+    "Goals": 3,
+    "Assists": 6
+  },
+  {
+    "Rank": 2,
+    "Name": "Ritom",
+    "Goals": 5,
+    "Assists": 1
+  },
+  {
+    "Rank": 3,
+    "Name": "Raeed",
+    "Goals": 0,
+    "Assists": 1
+  },
+  {
+    "Rank": 4,
+    "Name": "Dihan",
+    "Goals": 4,
+    "Assists": 1
+  },
+  {
+    "Rank": 5,
+    "Name": "Areeb",
+    "Goals": 1,
+    "Assists": 0
+  },
+  {
+    "Rank": 6,
+    "Name": "Araf",
+    "Goals": 0,
+    "Assists": 1
+  },
+  {
+    "Rank": 7,
+    "Name": "Afsan",
+    "Goals": 4,
+    "Assists": 6
+  },
+  {
+    "Rank": 8,
+    "Name": "Jubayer",
+    "Goals": 0,
+    "Assists": 1
+  },
+  {
+    "Rank": 9,
+    "Name": "Nobonil",
+    "Goals": 1,
+    "Assists": 1
+  },
+  {
+    "Rank": 10,
+    "Name": "Raad",
+    "Goals": 0,
+    "Assists": 1
+  },
+  {
+    "Rank": 11,
+    "Name": "Sadeque",
+    "Goals": 1,
+    "Assists": 0
+  },
+  {
+    "Rank": 12,
+    "Name": "Tawseef",
+    "Goals": 1,
+    "Assists": 0
+  },
+  {
+    "Rank": 13,
+    "Name": "Labib",
+    "Goals": 0,
+    "Assists": 1
+  }
+]
